@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RSP Management LLC">
+  <!-- Clean rounded square with RSP wordmark -->
+  <rect x="20" y="20" width="160" height="160" rx="20" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <text x="100" y="118" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="56" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="6">RSP</text>
+  <style>
+    @media (prefers-color-scheme: light) {
+      rect, text { 
+        stroke: #0a0a0a !important;
+        fill: #0a0a0a !important;
+      }
+    }
+  </style>
+</svg>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ryan Pretzer — Product & AI | RSP Management LLC</title>
+  <meta name="description" content="Portfolio and fractional product leadership services by Ryan Pretzer. I make complex products simple." />
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:title" content="Ryan Pretzer — Product & AI" />
+  <meta property="og:description" content="I make complex products simple. Portfolio + fractional services via RSP Management LLC." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://consulting.rspmgmt.com" />
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="logo-primary.svg" alt="RSP Management LLC logo" class="logo" />
+        <a href="/" aria-label="Go to home">Ryan Pretzer</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M 3 6 L 21 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M 3 12 L 21 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M 3 18 L 21 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="close-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M 6 6 L 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M 18 6 L 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/work.html">Work</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/writing.html">Essays</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="main" class="hero" aria-labelledby="h1">
+      <p class="eyebrow">RSP Management LLC</p>
+      <h1 id="h1">I make complex products simple.<br/>Product leadership • AI tooling • Mobile.</h1>
+      <p class="lede">I'm Ryan Pretzer — a product leader who ships. I build clear roadmaps, align teams, and get working software into users' hands. Hire me as your fractional Head of Product, or browse selected work below.</p>
+      <div class="cta">
+        <a class="btn" href="/services.html" data-cta="hero-primary">Hire me fractionally</a>
+        <a class="btn secondary" href="/work.html" data-cta="hero-secondary">See recent work</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="feat">
+      <h2 id="feat">Selected Work</h2>
+      <p class="lede">A concise index. Each tile opens a lightweight case overview.</p>
+      <div id="featured-grid" class="grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section" aria-labelledby="latest-essay" style="border-top:1px solid var(--soft); padding-top:56px">
+      <h2 id="latest-essay">Latest Essay</h2>
+      <p class="lede">Product leadership thoughts delivered weekly. <a href="/writing.html">Subscribe</a> or <a href="https://rspmgmt.substack.com" target="_blank" rel="noopener">read on Substack</a>.</p>
+      <div id="latest-essay-preview" style="margin-top:18px" aria-live="polite">
+        <p style="color:var(--muted)">Loading latest essay…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footgrid">
+      <div>© <span class="yr"></span> Ryan Pretzer · RSP Management LLC — All rights reserved.</div>
+      <div><a href="/about.html">About</a> · <a href="/services.html">Services</a> · <a href="/work.html">Work</a></div>
+      <div><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></div>
+      <div class="social-links" style="justify-content:flex-end">
+        <a href="https://www.linkedin.com/in/rpretzer" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <span class="social-icon"><img src="icons/social/linkedin.svg" alt="" aria-hidden="true"></span>
+        </a>
+        <a href="https://www.instagram.com/ryan_pretzer" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+          <span class="social-icon"><img src="icons/social/instagram.svg" alt="" aria-hidden="true"></span>
+        </a>
+        <a href="mailto:rpretzer@gmail.com" class="social-link" aria-label="Email">
+          <span class="social-icon"><img src="icons/social/email.svg" alt="" aria-hidden="true"></span>
+        </a>
+      </div>
+      <div><a class="btn secondary" href="/contact.html" data-cta="footer">Work together</a></div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ryan Pretzer",
+    "url": "https://consulting.rspmgmt.com",
+    "jobTitle": "Product Leader",
+    "worksFor": {"@type":"Organization","name": "RSP Management LLC"}
+  }
+  </script>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
